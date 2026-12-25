@@ -1,0 +1,26 @@
+{
+  "name": "Mio",
+  "short_name": "Mio",
+  "description": "あなた専用のパーソナルAIアシスタント＆スペースプラットフォーム",
+  "lang": "ja",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F4",
+  "theme_color": "#161816",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "mio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mio — Personal AI assistant & dynamic space platform",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "workspaces": [
+    "packages/shared",
+    "packages/space-sdk",
+    "apps/server",
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @mio/shared && npm run build -w @mio/space-sdk && npm run build -w @mio/server && npm run build -w @mio/web",
+    "build:shared": "npm run build -w @mio/shared",
+    "build:sdk": "npm run build -w @mio/space-sdk",
+    "build:server": "npm run build -w @mio/server",
+    "build:web": "npm run build -w @mio/web",
+    "dev": "sh -c 'npm run dev:server & s=$!; npm run dev:web & w=$!; trap \"kill $s $w 2>/dev/null\" INT TERM EXIT; wait'",
+    "dev:server": "npm run dev -w @mio/server",
+    "dev:web": "npm run dev -w @mio/web",
+    "start": "npm run start -w @mio/server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

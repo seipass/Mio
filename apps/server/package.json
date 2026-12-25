@@ -1,0 +1,19 @@
+{
+  "name": "@mio/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mio Harness Server — API, SQLite persistence, async orchestrator, and Space sandbox host",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "tsc -p tsconfig.json && node --watch ./dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "start": "node ./dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@mio/shared": "*"
+  }
+}
